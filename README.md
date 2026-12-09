@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Hacker News is Y Combinator's technology news aggregation and discussion platform. It exposes a public, read-only Firebase-backed API that gives developers real-time access to stories, comments, jobs, polls, and user profiles across the full HN dataset.
+Hacker News, operated by Y Combinator, is a leading technology news aggregation and discussion platform where developers, entrepreneurs, and tech enthusiasts share and discuss the latest developments in software, hardware, and startups. The public, read‑only API provides real‑time access to stories, comments, jobs, polls, and user profiles, enabling developers to build applications that surface Hacker News content, analyze trends, or integrate community discussions into their services. It is built on a Firebase backend and offers a simple, stable endpoint for retrieving the full HN dataset without authentication.
 
-**Areas:** Developer Community · Technology News · Y Combinator
+**Areas:** Developer Community · Technology News · Y Combinator · News Aggregator · Community Discussion · Startup Ecosystem
 
 ## Hacker News on APIs.io
 
@@ -89,6 +89,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Hacker News Agentic Access](https://apis.io/agentic-access/hacker-news/hacker-news-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Item](https://apis.io/schemas/hacker-news/hacker-news-item/)
+- [User](https://apis.io/schemas/hacker-news/hacker-news-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hacker News Context](https://apis.io/jsonld/hacker-news/hacker-news-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -98,6 +111,21 @@ Postman and Open Collection request collections.
 - [Hacker News Items Lists API](https://apis.io/collections/hacker-news/open-hacker-news-lists-api/)
 - [Hacker News Items Live API](https://apis.io/collections/hacker-news/open-hacker-news-live-api/)
 - [Hacker News Items Users API](https://apis.io/collections/hacker-news/open-hacker-news-users-api/)
+
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Hacker News Items Api Phrasing Overlay](https://apis.io/overlays/hacker-news/hacker-news-items-api-phrasing-overlay/)
+- [Hacker News Lists Api Phrasing Overlay](https://apis.io/overlays/hacker-news/hacker-news-lists-api-phrasing-overlay/)
+- [Hacker News Live Api Phrasing Overlay](https://apis.io/overlays/hacker-news/hacker-news-live-api-phrasing-overlay/)
+- [Hacker News Users Api Phrasing Overlay](https://apis.io/overlays/hacker-news/hacker-news-users-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hacker News API Rules](https://apis.io/rules/hacker-news/hacker-news-rules/)
 
 #### Security (1)
 
@@ -129,23 +157,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://news.ycombinator.com/)
 - [Documentation](https://github.com/HackerNews/API)
+- [Blog](https://www.ycombinator.com/blog)
 - [Security](https://news.ycombinator.com/security.html)
 - [Terms of service](https://news.ycombinator.com/legal)
 
 ## API Evangelist rating
 
-**Kin Score 26.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 43.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Contract quality | 47.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,6 +197,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
